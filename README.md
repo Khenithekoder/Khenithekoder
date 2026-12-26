@@ -6,7 +6,7 @@
 
 <div align="center">
 
-# Hello There there, I'm Wakheni Frans 👋
+# Hello There, I'm Wakheni👋
 
 ### Software Engineer | Aspiring Full-Stack Developer | Technology Enthusiast
 
