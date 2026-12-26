@@ -71,10 +71,11 @@ Developing applications across the frontend and backend.
 
 </td>
 </tr>
+<!-- 
 <tr>
-<td colspan="2" valign="top">
+<td colspan="2" valign="top"> -->
 
-### 🤖 Artificial Intelligence & IoT
+<!-- ### 🤖 Artificial Intelligence & IoT
 
 Exploring intelligent systems and their potential to enhance software applications.
 
@@ -84,7 +85,9 @@ Exploring intelligent systems and their potential to enhance software applicatio
 - Practical AI integration
 
 </td>
-</tr>
+</tr> 
+-->
+
 </table>
 
 ---
